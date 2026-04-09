@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>not_sytr0 Hub - Download</title>
+    <style>
+        body { background-color: #0f0f0f; color: #ffffff; font-family: 'Segoe UI', sans-serif; text-align: center; padding-top: 100px; }
+        .download-btn { background-color: #ff4444; color: white; padding: 20px 40px; border-radius: 12px; text-decoration: none; font-size: 20px; font-weight: bold; border: none; cursor: pointer; }
+        .download-btn:hover { background-color: #cc0000; }
+    </style>
+</head>
+<body>
+
+    <h1>not_sytr0 Hub v3</h1>
+    <p>The #1 Windows Roblox Utility</p>
+    <br><br>
+
+    <a href="your_executor_download_link.zip" class="download-btn" id="downloadBtn">DOWNLOAD NOW</a>
+
+    <script>
+        document.getElementById("downloadBtn").addEventListener("click", function(event) {
+            // Checks if the device is an iPhone, iPad, or iPod
+            const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent);
+
+            if (isIOS) {
+                // This stops the actual download from starting
+                event.preventDefault(); 
+                
+                // This shows the notification on their screen
+                alert("System Error:\nThis device is not supported for the current iOS version. not_sytr0 Hub only supports Windows 10/11.");
+            }
+        });
+    </script>
+
+</body>
+</html>
